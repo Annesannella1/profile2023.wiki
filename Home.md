@@ -1,5 +1,6 @@
 Profile2023 was my first attempt with ReactJS.  I'm not sure of the why people use it to tell you the truth.  It is so not easy and the overhead I want to research more, but YUCK for now.
-Any way..
+Any way...
+
 This code is written in JavaScript and utilizes the React library to create a personal portfolio website. The code defines a set of React components that make up different sections of the website, including the menu, navigation bar, header, about, projects, contact, footer, and social links. The website is designed to showcase the author's skills, projects, and contact information.
 
 Here's a breakdown of the different components and their purposes:
@@ -29,4 +30,5 @@ Here's a breakdown of the different components and their purposes:
 The code also includes some JavaScript code to handle smooth scrolling for internal links and to animate elements as the user scrolls down the page.
 
 Overall, this code represents a complete React-based portfolio website that can be used to showcase a web developer's or designer's skills and projects.
-Free Research Preview. ChatGPT may produce inaccurate information about people, places, or facts. [ChatGPT August 3 Version](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+Thank you and if you have questions please contact at annesannella@yahoo.com with subject "profile2023 ?".
